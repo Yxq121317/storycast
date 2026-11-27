@@ -1,0 +1,4 @@
+# pnpm 12 blocks dependency build scripts by default; esbuild needs its install
+# script to place the platform binary used by Vite.
+allowBuilds:
+  esbuild: true

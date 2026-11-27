@@ -1,0 +1,14 @@
+# StoryCast runtime + test dependencies.
+# Offline-first: the deterministic Mock provider is the default fallback, so the
+# whole product (story, characters, dialogue, interactive pages, metrics) runs
+# without any API key or network access.
+fastapi==0.139.2
+uvicorn==0.51.0
+pydantic==2.12.4
+httpx==0.28.1
+python-multipart==0.0.33
+pillow>=10.0
+
+# Tests
+pytest==8.4.2
+pytest-asyncio==1.5.0

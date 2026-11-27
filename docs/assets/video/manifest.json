@@ -1,0 +1,285 @@
+{
+  "book_id": "bk_745764aa6356",
+  "title": "秋天的颜色·绘本",
+  "style": "温暖水彩",
+  "generated_at": "2026-11-25T13:06:32Z",
+  "fps": 24,
+  "resolution": "1280x720",
+  "blocks": 8,
+  "total_duration": 169.92,
+  "voice_map": {
+    "旁白": "Chelsie",
+    "小兔子": "Cherry",
+    "妈妈": "Serena",
+    "枫树爷爷": "Ethan",
+    "银杏姐姐": "Jada"
+  },
+  "full_video": "storybook-full.mp4",
+  "pages": [
+    {
+      "index": 0,
+      "page_id": "pg_ce5e2ebfbe48",
+      "page_index": 1,
+      "title": "小兔子的疑问",
+      "hash": "2bc5407de3b8f3b0",
+      "duration": 22.0,
+      "frames": 528,
+      "bytes": 1753840,
+      "file": "lesson-01.mp4",
+      "voices": [
+        "Chelsie",
+        "Cherry"
+      ],
+      "speakers": [
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        }
+      ],
+      "narration_url": "/assets/narration/bk_745764aa6356/page-01.wav"
+    },
+    {
+      "index": 1,
+      "page_id": "pg_cadaf943a13a",
+      "page_index": 2,
+      "title": "枫树爷爷的红色",
+      "hash": "fd6e541faaf41b56",
+      "duration": 22.0,
+      "frames": 528,
+      "bytes": 2393674,
+      "file": "lesson-02.mp4",
+      "voices": [
+        "Chelsie",
+        "Cherry"
+      ],
+      "speakers": [
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        },
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        }
+      ],
+      "narration_url": "/assets/narration/bk_745764aa6356/page-02.wav"
+    },
+    {
+      "index": 2,
+      "page_id": "pg_3b045717bb29",
+      "page_index": 3,
+      "title": "银杏姐姐的黄色",
+      "hash": "66b07d69676de117",
+      "duration": 22.0,
+      "frames": 528,
+      "bytes": 2551766,
+      "file": "lesson-03.mp4",
+      "voices": [
+        "Chelsie",
+        "Cherry"
+      ],
+      "speakers": [
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        },
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        },
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        }
+      ],
+      "narration_url": "/assets/narration/bk_745764aa6356/page-03.wav"
+    },
+    {
+      "index": 3,
+      "page_id": "pg_fe0829788edb",
+      "page_index": 4,
+      "title": "稻田叔叔的橙色",
+      "hash": "d6bc4f428a20510f",
+      "duration": 19.2,
+      "frames": 461,
+      "bytes": 2001339,
+      "file": "lesson-04.mp4",
+      "voices": [
+        "Chelsie",
+        "Cherry"
+      ],
+      "speakers": [
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        },
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        }
+      ],
+      "narration_url": "/assets/narration/bk_745764aa6356/page-04.wav"
+    },
+    {
+      "index": 4,
+      "page_id": "pg_4fbc7aff3751",
+      "page_index": 5,
+      "title": "小兔子的困惑",
+      "hash": "5fec15540c909d89",
+      "duration": 22.0,
+      "frames": 528,
+      "bytes": 1624677,
+      "file": "lesson-05.mp4",
+      "voices": [
+        "Chelsie",
+        "Cherry"
+      ],
+      "speakers": [
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        },
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        }
+      ],
+      "narration_url": "/assets/narration/bk_745764aa6356/page-05.wav"
+    },
+    {
+      "index": 5,
+      "page_id": "pg_2b0c09266271",
+      "page_index": 6,
+      "title": "秋天是彩色的",
+      "hash": "679b3fb14c1fd622",
+      "duration": 19.84,
+      "frames": 476,
+      "bytes": 2456814,
+      "file": "lesson-06.mp4",
+      "voices": [
+        "Chelsie",
+        "Cherry"
+      ],
+      "speakers": [
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        },
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        }
+      ],
+      "narration_url": "/assets/narration/bk_745764aa6356/page-06.wav"
+    },
+    {
+      "index": 6,
+      "page_id": "pg_7819bab4449e",
+      "page_index": 7,
+      "title": "做一本小书",
+      "hash": "cc662c10baf3d703",
+      "duration": 20.88,
+      "frames": 501,
+      "bytes": 1833256,
+      "file": "lesson-07.mp4",
+      "voices": [
+        "Chelsie",
+        "Cherry"
+      ],
+      "speakers": [
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        }
+      ],
+      "narration_url": "/assets/narration/bk_745764aa6356/page-07.wav"
+    },
+    {
+      "index": 7,
+      "page_id": "pg_f6988fb7b08b",
+      "page_index": 8,
+      "title": "送给妈妈",
+      "hash": "81ac60fa5797f19d",
+      "duration": 22.0,
+      "frames": 528,
+      "bytes": 2053182,
+      "file": "lesson-08.mp4",
+      "voices": [
+        "Chelsie",
+        "Cherry",
+        "Serena"
+      ],
+      "speakers": [
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        },
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "小兔子",
+          "voice": "Cherry"
+        },
+        {
+          "speaker": "旁白",
+          "voice": "Chelsie"
+        },
+        {
+          "speaker": "妈妈",
+          "voice": "Serena"
+        }
+      ],
+      "narration_url": "/assets/narration/bk_745764aa6356/page-08.wav"
+    }
+  ]
+}

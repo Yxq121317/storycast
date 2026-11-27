@@ -1,0 +1,18 @@
+[project]
+name = "storycast"
+version = "0.1.0"
+description = "StoryCast - AI picture-book studio for kindergarten teachers (story / characters / dialogue / interactive pages / evals)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

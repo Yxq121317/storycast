@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "description": "Story golden set for the StoryCast evaluation harness. Each case declares the expected structure of a generated picture book: theme, page count, the semantic keywords the text should cover and the characters that may appear. The mock provider baseline measures the harness itself (JSON contract, metric plumbing), not model quality — see docs/evaluation.md.",
+  "cases": [
+    {
+      "id": "story_autumn_01",
+      "theme": "秋天的颜色",
+      "subject": "语言",
+      "grade": "中班",
+      "style": "温暖水彩",
+      "page_count": 8,
+      "keywords": ["落叶", "枫叶", "金黄", "丰收"],
+      "characters": ["小兔子", "兔妈妈"],
+      "notes": "主题取自种子课程「秋天的颜色」，要求跨页保持小兔子与兔妈妈的角色一致性。"
+    },
+    {
+      "id": "story_seed_02",
+      "theme": "小种子发芽",
+      "subject": "科学",
+      "grade": "中班",
+      "style": "清新水彩",
+      "page_count": 6,
+      "keywords": ["种子", "发芽", "阳光", "浇水"],
+      "characters": ["小种子", "小雨点"],
+      "notes": "科学领域，关键词覆盖发芽条件（阳光/浇水）。"
+    },
+    {
+      "id": "story_teeth_03",
+      "theme": "爱护牙齿",
+      "subject": "健康",
+      "grade": "中班",
+      "style": "明亮卡通",
+      "page_count": 6,
+      "keywords": ["刷牙", "牙齿", "牙膏", "漱口"],
+      "characters": ["小熊", "牙医"],
+      "notes": "健康领域，检查关键卫生动词是否被生成文本覆盖。"
+    },
+    {
+      "id": "story_share_04",
+      "theme": "分享的快乐",
+      "subject": "社会",
+      "grade": "中班",
+      "style": "温暖水彩",
+      "page_count": 8,
+      "keywords": ["分享", "苹果", "朋友", "开心"],
+      "characters": ["小猴子", "小松鼠"],
+      "notes": "社会领域，结尾需要落在「分享带来快乐」。"
+    },
+    {
+      "id": "story_night_05",
+      "theme": "勇敢的夜晚",
+      "subject": "语言",
+      "grade": "大班",
+      "style": "梦幻水彩",
+      "page_count": 8,
+      "keywords": ["夜晚", "月亮", "星星", "勇敢"],
+      "characters": ["小狐狸", "月亮"],
+      "notes": "情绪主题，检查「勇敢」这一情绪关键词与夜晚意象。"
+    },
+    {
+      "id": "story_water_06",
+      "theme": "会变的水",
+      "subject": "科学",
+      "grade": "中班",
+      "style": "清新水彩",
+      "page_count": 6,
+      "keywords": ["水", "冰", "融化", "云朵"],
+      "characters": ["小水滴", "太阳"],
+      "notes": "科学领域，期望覆盖水的三态；「云朵」刻意保留为易被遗漏的期望词，用于验证关键词覆盖率不是恒等于 1。"
+    }
+  ]
+}
